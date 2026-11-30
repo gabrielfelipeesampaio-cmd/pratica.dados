@@ -1,0 +1,7 @@
+variavel,descricao,tipo,unidade,origem,tratamento
+uf,Unidade da Federação de residência,Categórica (texto),Sigla UF,UF,Mapeamento dos códigos oficiais IBGE (11 a 53) para siglas das 27 UFs
+regiao,Grande Região Geográfica do Brasil,Categórica (texto),Nome da região,Derivada de UF,"Agrupamento pelo 1º dígito do código da UF (Norte, Nordeste, Sudeste, Sul, Centro-Oeste)"
+idade,Idade do morador na data de referência,Numérica discreta,Anos completos,V2009,Mantida como numérica inteira; apenas pessoas de 14 anos ou mais (PIA) possuem horas trabalhadas válidas
+sexo,Sexo do morador,Categórica (texto),Categoria,V2007,"Recodificada segundo IBGE: 1 -> Homem, 2 -> Mulher"
+alfabetizado,Condição de saber ler e escrever (alfabetização),Categórica (texto),Categoria,V3001,"Recodificada segundo IBGE: 1 -> Sim, 2 -> Não (única variável educacional presente no arquivo bruto)"
+horas_trabalho,Horas efetivamente trabalhadas na semana de referência em todos os trabalhos,Numérica contínua,Horas/semana,VD4035,Mantida na escala original (0 a 120h); filtrada para registros não nulos (define os indivíduos ocupados)
